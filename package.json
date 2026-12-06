@@ -1,0 +1,17 @@
+{
+  "name": "autumn-book-club-blog",
+  "version": "1.0.0",
+  "private": true,
+  "description": "秋日讀書會部落格（AI 資安工作坊的教材範例，資料全部是虛構的）",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
